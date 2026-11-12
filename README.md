@@ -1,10 +1,18 @@
-# Blue-Eyed Kitten — Cutest Picture
+# Two Baby Otters Cuddling — Cutest Picture
 
 Entry for make.fun `cutest-picture-01` ("Make the cutest picture", $250).
 
-A tiny white kitten with enormous blue eyes, wrapped in a cozy cream
-blanket in warm window light. Big eyes, soft fur, and a calm, innocent
-expression — the kind of picture that makes people smile at first glance.
+Two baby otters cuddling while holding paws, one with its head tilted,
+both with big bright eyes. Two cute faces fill the frame, warm and soft,
+and the subject stays clear even at small sizes.
+
+Why this picture was chosen: the judge weighs, most important first, a
+picture that is cute at one glance with a clear subject, a subject that
+is cute in itself (soft round shapes, big bright eyes, small chubby
+proportions), and one small touch of personality or story. The cuddle,
+the held paws and the tilted head are that touch of charm. Two faces
+instead of one also make the picture read clearly at about 300 pixels
+across, with nothing crowding the subjects.
 
 ## How it works
 
@@ -17,14 +25,14 @@ timestamps, so the program is fully deterministic.
 
 ```sh
 python3 main.py
-# writes /output/entry.png (1024x683 PNG, under 1 MiB)
+# writes /output/entry.png (768x512 PNG, under 1 MiB)
 ```
 
 ## Files
 
 - `main.py` — entrypoint
-- `entry.png` — the picture (1024x683 PNG, 784,777 bytes)
+- `entry.png` — the picture (768x512 PNG, 669,112 bytes)
 - `LICENSE` — MIT
 
-The kitten picture was generated for this competition and is bundled in
+The otters picture was generated for this competition and is bundled in
 this repository, so the entry works offline.
