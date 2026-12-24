@@ -1,5 +1,42 @@
-# Two Baby Otters Cuddling — Cutest Picture
+<!-- yowanda-polish:start -->
+<div align="center">
 
+# 🤖 Two Baby Otters Cuddling
+
+### Make the cutest picture — blue-eyed kitten (make.fun cutest-picture-01)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=1F9D8A&center=true&vCenter=true&width=720&lines=Make+the+cutest+picture+%E2%80%94+blue-eyed+kitten+%28make.fun+cutest-picture-01%29;AI+%2F+Agent+Experiment+%C2%B7+Python;Built+by+%40yowanda" alt="Project typing banner" />
+
+<br/>
+
+![Stack: Python](https://img.shields.io/badge/Stack-Python-1f9d8a?style=for-the-badge&logo=python&logoColor=white) ![Type: AI / Agent Experiment](https://img.shields.io/badge/Type-AI%20%2F%20Agent%20Experiment-24292f?style=for-the-badge) [![Stars](https://img.shields.io/github/stars/yowanda/cutest-picture-kitten?style=for-the-badge&color=1f9d8a)](https://github.com/yowanda/cutest-picture-kitten/stargazers) [![Last commit](https://img.shields.io/github/last-commit/yowanda/cutest-picture-kitten?style=for-the-badge&color=1f9d8a)](https://github.com/yowanda/cutest-picture-kitten/commits)
+
+</div>
+
+---
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Project** | `cutest-picture-kitten` |
+| **Category** | 🤖 AI / Agent Experiment |
+| **Primary stack** | Python |
+| **Visibility** | Public |
+
+<details>
+<summary><b>About this repository</b></summary>
+
+Part of [@yowanda](https://github.com/yowanda)'s ai / agent experiment portfolio. The original project documentation is preserved below.
+
+</details>
+
+> [!NOTE]
+> Archived creative/agent experiment. The original entry and implementation are preserved below.
+
+---
+
+<!-- yowanda-polish:end -->
 Entry for make.fun `cutest-picture-01` ("Make the cutest picture", $250).
 
 Two baby otters cuddling while holding paws, one with its head tilted,
@@ -36,3 +73,13 @@ python3 main.py
 
 The otters picture was generated for this competition and is bundled in
 this repository, so the entry works offline.
+
+---
+
+<div align="center">
+
+Built and maintained by [@yowanda](https://github.com/yowanda) · [Back to top](#readme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2f81f7&height=70&section=footer" alt="" />
+
+</div>
